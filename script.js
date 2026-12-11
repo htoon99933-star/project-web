@@ -19,3 +19,15 @@ copyBtn.onclick = function () {
   copyMsg.textContent = "البريد الإلكتروني: htwn936@gmail.com";
   console.log("Email clicked: htwn936@gmail.com");
 };
+
+var imgs = document.getElementsByTagName("img");
+var i = 0;
+
+while (i < imgs.length) {
+  imgs[i].onclick = function () {
+    if (this.complete === false || this.naturalWidth === 0) {
+      alert(this.alt);
+    }
+  };
+  i = i + 1;
+}
