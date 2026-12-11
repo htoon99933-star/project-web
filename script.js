@@ -16,6 +16,6 @@ var copyBtn = document.getElementById("copy-btn");
 var copyMsg = document.getElementById("copy-msg");
 
 copyBtn.onclick = function () {
-  copyMsg.textContent = "البريد الإلكتروني: htwn936@gmail.com";
+  copyMsg.textContent = "Email: htwn936@gmail.com";
   console.log("Email clicked: htwn936@gmail.com");
 };
