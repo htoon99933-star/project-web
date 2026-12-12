@@ -1,4 +1,4 @@
-<h1 align="center">🌸 HTWN Khalid Alanqari 🌸</h1>
+<h1 align="center">🌸 htwn khaled alangry 🌸</h1>
 <h3 align="center">💻 Personal CV Website</h3>
 
 <p align="center">
@@ -26,49 +26,26 @@
 
 ## 📖 About the Project
 
-This is my personal CV web page, made for the course **CSC 3302 Web Applications Development** at Shaqra University. It introduces me beyond a traditional CV: my education, skills, hobbies, drawings, volunteering and goals. 🎨
+This is my personal CV web page, made for the course **CSC 3302 Web Applications Development** at Shaqra University. It introduces me and my journey beyond a traditional CV: my studies, skills, hobbies, drawings, volunteering, goals, and contact details. 🎨
 
-The website is written in **Arabic**. 🇸🇦
+The website is written in **English**. 🌐
 
 ## 🗂️ Sections of the Website
 
 | | Section | What it shows |
 |---|---|---|
-| 👩‍💻 | About Me | A short introduction about me |
-| 🎓 | Education | High school and university |
-| ⭐ | Skills | Technical skills, personal skills and languages |
-| 🏊‍♀️ | Hobbies | Drawing, swimming, cooking and more |
-| 🎨 | My Drawings | Current and old drawings |
-| 🤝 | Volunteering and Projects | Volunteering, school projects and certificates |
-| 🎯 | Goals | What I want to achieve |
-| 📧 | Contact | My email |
+| 👩‍💻 | About Me | A short introduction about me and my CS studies at Shaqra University |
+| ⭐ | Skills | Technical skills, personal skills, and languages |
+| 🏊‍♀️ | Hobbies and Interests | Drawing, swimming, cinematic effects, cooking & Cinnabon story, Respect server, and travel |
+| 🎨 | My Drawings | Current drawings and old drawings |
+| 🤝 | Volunteering and Projects | Volunteering, creative content, school projects, and certificates |
+| 🎯 | My Goals and Ambitions | What I want to achieve in the future |
+| 📧 | Contact | My email and quick copy button |
 
 ## 🛠️ Technologies Used
 
-- 🧱 **HTML** to build the structure of the page
-- 🎨 **CSS** for colors, layout and design
-- ⚡ **JavaScript** for the mobile menu, the back-to-top button and the copy-email button
+- 🧱 **HTML** to build the structure of the page and hover/alt image descriptions
+- 🎨 **CSS** for colors, layout, and left-to-right (`ltr`) styling
+- ⚡ **JavaScript** for the back-to-top button and the copy-email button
 
 ## 📁 Project Structure
-
-```
-project-web/
-├── index.html
-├── style.css
-├── script.js
-└── images/
-```
-
-## 🖼️ Some of My Drawings
-
-<p align="center">
-  <img src="images/shaheen.png" width="30%" alt="Drawing of a character named Shaheen">
-  <img src="images/respect-scene.png" width="30%" alt="Scene from the Respect server">
-  <img src="images/tile-sea.png" width="30%" alt="Underwater drawing on tile">
-</p>
-
-## 📬 Contact
-
-💌 htwn936@gmail.com
-
-<p align="center">Made with 💗 by HTWN</p>
