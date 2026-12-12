@@ -3,14 +3,14 @@
   margin: 0;
   padding: 0;
 }
- 
+
 body {
   font-family: Tahoma, Arial, sans-serif;
   color: #3a0a16;
   background-color: #fff1f5;
   line-height: 1.8;
 }
- 
+
 .navbar {
   position: fixed;
   top: 0;
@@ -20,86 +20,86 @@ body {
   padding: 14px 28px;
   z-index: 10;
 }
- 
+
 .nav-title {
   color: white;
   font-weight: bold;
   margin: 0;
 }
- 
+
 .hero {
   background-color: #8b1230;
   color: white;
   text-align: center;
   padding: 130px 20px 70px;
 }
- 
+
 .hello {
   color: #f4a6c0;
   font-size: 20px;
 }
- 
+
 .hero h1 {
   font-size: 50px;
 }
- 
+
 .line {
   width: 120px;
   height: 5px;
   background-color: #f4a6c0;
   margin: 10px auto 16px;
 }
- 
+
 .subtitle {
   font-size: 20px;
 }
- 
+
 .section {
   width: 860px;
   margin: 0 auto;
   padding: 55px 20px;
 }
- 
+
 .dark {
   width: 100%;
   background-color: #5c0a1e;
   color: white;
 }
- 
+
 .dark .inner {
   width: 820px;
   margin: 0 auto;
 }
- 
+
 h2 {
   color: #8b1230;
   font-size: 32px;
   margin-bottom: 20px;
 }
- 
+
 .dark h2 {
   color: #f4a6c0;
 }
- 
+
 h3 {
   color: #8b1230;
   margin-bottom: 6px;
 }
- 
+
 .dark h3 {
   color: #f4a6c0;
 }
- 
+
 p {
   margin-bottom: 12px;
 }
- 
+
 .tags {
   list-style: none;
   overflow: auto;
   margin-bottom: 18px;
 }
- 
+
 .tags li {
   float: left;
   background-color: white;
@@ -110,11 +110,11 @@ p {
   margin-bottom: 10px;
   font-weight: bold;
 }
- 
+
 .cards {
   overflow: auto;
 }
- 
+
 .card {
   float: left;
   background-color: white;
@@ -125,41 +125,41 @@ p {
   margin-right: 16px;
   margin-bottom: 16px;
 }
- 
+
 .card img {
   width: 100%;
   display: block;
   margin: 10px 0;
   border: 1px solid #d6336c;
 }
- 
+
 .card .meta {
   color: #d6336c;
   font-weight: bold;
 }
- 
+
 .cert-card {
   clear: both;
   width: 100%;
   margin-right: 0;
 }
- 
+
 .cert-card img {
   width: 100%;
   display: block;
   margin-top: 12px;
   border: 1px solid #d6336c;
 }
- 
+
 .sub {
   margin: 26px 0 12px;
   clear: both;
 }
- 
+
 .gallery {
   overflow: auto;
 }
- 
+
 .gallery figure {
   float: left;
   background-color: white;
@@ -170,16 +170,16 @@ p {
   margin-right: 16px;
   margin-bottom: 16px;
 }
- 
+
 .gallery img {
   width: 100%;
   display: block;
 }
- 
+
 .gallery figcaption {
   padding: 10px 14px;
 }
- 
+
 .goal {
   background-color: white;
   color: #3a0a16;
@@ -187,17 +187,31 @@ p {
   padding: 16px 20px;
   margin-bottom: 14px;
 }
- 
+
 .goal h3 {
   color: #8b1230;
 }
- 
+
 #email-link {
   color: #8b1230;
   font-size: 20px;
   font-weight: bold;
 }
- 
+
+.contact-form {
+  margin-top: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 300px;
+  padding: 8px;
+  border: 1px solid #8b1230;
+  background-color: white;
+  color: #3a0a16;
+  font-family: Tahoma, Arial, sans-serif;
+}
+
 .btn {
   background-color: #d6336c;
   color: white;
@@ -205,14 +219,14 @@ p {
   padding: 12px 28px;
   font-size: 16px;
 }
- 
+
 .copy-msg {
   margin-top: 10px;
   color: #8b1230;
   font-weight: bold;
   display: none;
 }
- 
+
 .footer {
   background-color: #3d0613;
   color: #f4a6c0;
@@ -220,11 +234,11 @@ p {
   padding: 18px;
   clear: both;
 }
- 
+
 .footer p {
   margin: 0;
 }
- 
+
 .top-btn {
   position: fixed;
   bottom: 20px;
@@ -235,7 +249,4 @@ p {
   background-color: #d6336c;
   color: white;
   font-size: 20px;
-  text-align: center;
-  line-height: 44px;
-  text-decoration: none;
 }
