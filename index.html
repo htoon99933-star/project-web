@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>htwn khaled alangry | CV</title>
+  <title>Hatoon Khalid Al-Anqari | CV</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,17 +12,17 @@
   </noscript>
 
   <header class="navbar">
-    <p class="nav-title">About Me</p>
+    <p class="nav-title">Hatoon Khalid Al-Anqari</p>
   </header>
 
   <section id="home" class="hero">
     <p class="hello">Hello, I am</p>
-    <h1>htwn khaled alangry</h1>
+    <h1>Hatoon Khalid Al-Anqari</h1>
     <div class="line"></div>
     <p class="subtitle">Computer Science Student at Shaqra University</p>
   </section>
 
-  <main>
+  <div>
 
     <section id="about" class="section">
       <p>
@@ -65,7 +65,7 @@
         <div class="card">
           <h3>Cooking and the Cinnabon Story</h3>
           <p>I love cooking and am good at making Cinnabon, and this is a photo of the Cinnabon that turned out right and tasted delicious.</p>
-          <img src="images/senabon.jpeg" alt="Photo of Cinnabon made by me" title="Photo of Cinnabon made by me">
+          <img src="images/senabon.png" alt="Photo of Cinnabon made by me" title="Photo of Cinnabon made by me">
           <p>Once I made Cinnabon and put way too much sugar in the filling, so when I baked it in the oven the sugar melted and burned while the dough was not cooked yet, so I left it until the dough baked and it came out burnt and edible like a biscuit! After that I tried next time to get it right and actually got it right.</p>
         </div>
         <div class="card"><h3>Respect Server</h3><p>I follow the Respect server in GTA with its scenarios and characters, and I draw scenes and characters from it.</p></div>
@@ -157,15 +157,16 @@
       <h2>Contact</h2>
       <p>I am happy to hear from you via email:</p>
       <p><a id="email-link" href="mailto:htwn936@gmail.com">htwn936@gmail.com</a></p>
-      <button id="copy-btn" class="btn">Copy Email</button>
-      <p id="copy-msg" class="copy-msg"></p>
+      <button id="copy-btn" class="btn" onclick="showEmail()">Copy Email</button>
+      <p id="copy-msg" class="copy-msg">Email: htwn936@gmail.com</p>
     </section>
 
-  </main>
+  </div>
 
-  <footer class="footer"><p>&copy; 2026 htwn khaled alangry</p></footer>
-  <button id="top-btn" class="top-btn">&#8593;</button>
+  <footer class="footer"><p>&copy; 2026 Hatoon Khalid Al-Anqari</p></footer>
+  <button id="top-btn" class="top-btn" onclick="goTop()">↑</button>
 
-  <script src="script.js"></script>
+  <script type="text/javascript" src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script type="text/javascript" src="script.js"></script>
 </body>
 </html>
